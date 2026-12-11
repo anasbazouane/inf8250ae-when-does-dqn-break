@@ -1,0 +1,7 @@
+torch>=2.2
+gymnasium[mujoco]>=1.0   # includes mujoco, imageio, packaging: prebuilt wheels, nothing to compile
+box2d>=2.3.10            # LunarLander; prebuilt wheels (Python <= 3.13): no swig or C++ compiler needed
+pygame>=2.1.3            # required by gymnasium to load the Box2D environments
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8

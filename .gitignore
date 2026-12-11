@@ -1,0 +1,14 @@
+# raw runs are distributed as results.zip in the GitHub Release
+results/
+logs/
+smoke_results/
+
+
+*.log
+MUJOCO_LOG.TXT
+__pycache__/
+*.pyc
+.venv/
+*.aux
+*.out
+*.synctex.gz
